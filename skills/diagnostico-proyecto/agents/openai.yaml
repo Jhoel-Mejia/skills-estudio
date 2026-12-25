@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnóstico de proyecto"
+  short_description: "Evalúa qué funciona y qué arquitectura necesita el negocio"
+  default_prompt: "Usa $diagnostico-proyecto para decirme qué tengo, qué falta y qué arquitectura conviene según mi objetivo. Solo lectura y respuestas en el chat."

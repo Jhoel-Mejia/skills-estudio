@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mi estudio"
+  short_description: "Diseña landings y pantallas con carácter propio"
+  default_prompt: "Usa $mi-estudio para diseñar una landing con carácter propio. Antes de construir, propón dos ideas y pregúntame lo que falte."

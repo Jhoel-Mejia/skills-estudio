@@ -1,0 +1,4 @@
+interface:
+  display_name: "Camino"
+  short_description: "En qué va tu proyecto, qué sigue y cómo volver si se desvió"
+  default_prompt: "Usa $camino para ver en qué punto está este proyecto, decirme qué sigue y acompañarme paso a paso."

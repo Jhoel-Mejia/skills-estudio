@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revisión de web y Google"
+  short_description: "Qué oculta o frena una web y qué falta para lanzarla"
+  default_prompt: "Usa $revision-web para revisar esta web, decirme qué la frena en Google y marcar conmigo lo que ya hice y lo que falta."

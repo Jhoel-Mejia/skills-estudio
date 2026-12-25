@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orquestar"
+  short_description: "Varios agentes: plan, construcción y verificación por vueltas"
+  default_prompt: "Usa $orquestar para construir esta fase con un plan, agentes que construyen y otro que verifica. Muéstrame el plan y los límites antes de empezar."

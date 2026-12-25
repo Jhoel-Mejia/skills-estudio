@@ -1,0 +1,30 @@
+{
+  "name": "skills-estudio",
+  "owner": {
+    "name": "Jhoel-Mejia"
+  },
+  "metadata": {
+    "description": "Skills en español para construir con IA sin perder el camino.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "skills-estudio",
+      "description": "Una guía que dice en qué va tu proyecto y qué sigue, y siete skills para documentar, diseñar, construir y revisar.",
+      "source": "./",
+      "strict": false,
+      "license": "CC-BY-NC-4.0",
+      "homepage": "https://github.com/Jhoel-Mejia/skills-estudio",
+      "skills": [
+        "./skills/camino",
+        "./skills/documentar-proyecto",
+        "./skills/guia-visual",
+        "./skills/orquestar",
+        "./skills/mi-estudio",
+        "./skills/diagnostico-proyecto",
+        "./skills/revision-web",
+        "./skills/revision-seguridad"
+      ]
+    }
+  ]
+}

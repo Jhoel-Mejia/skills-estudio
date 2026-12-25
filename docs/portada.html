@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- Origen de portada.webp. Se abre a 1280 × 640 y se captura al doble. -->
+<html lang="es"><meta charset="utf-8"><title>Portada</title>
+<style>
+@font-face{font-family:Hanken;src:url(hanken.woff2);font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+body{width:1280px;height:640px;overflow:hidden;background:#08724a;color:#f3fbf6;font-family:Hanken;position:relative}
+h1{position:absolute;left:72px;top:62px;font-weight:820;font-size:92px;line-height:.98;letter-spacing:-.05em}
+svg{position:absolute;inset:0}
+.via{fill:none;stroke:#10231c;stroke-width:34;stroke-linecap:round;stroke-linejoin:round}
+.raya{fill:none;stroke:#bfe6d1;stroke-width:3;stroke-dasharray:2 15;stroke-linecap:round}
+.desvio{fill:none;stroke:#0b5236;stroke-width:24;stroke-linecap:round}
+.vuelta{fill:none;stroke:#ffd23f;stroke-width:4;stroke-dasharray:2 13;stroke-linecap:round}
+.punto{fill:#f3fbf6;stroke:#10231c;stroke-width:7}
+text{font-family:Hanken;font-weight:720;font-size:27px;letter-spacing:-.02em;fill:#f3fbf6}
+.nota{font-weight:560;font-size:20px;fill:#bfe6d1;letter-spacing:-.01em}
+</style>
+<h1>Construye con IA<br>sin perder el camino</h1>
+<svg viewBox="0 0 1280 640">
+  <path class="desvio" d="M646 474C672 392 730 356 788 358C858 360 876 430 838 462C812 484 786 488 778 528"/>
+  <path class="via" d="M-30 560C70 560 90 430 190 430S330 540 430 520S520 470 600 468S740 560 846 520S960 392 1060 392S1180 470 1310 330"/>
+  <path class="raya" d="M-30 560C70 560 90 430 190 430S330 540 430 520S520 470 600 468S740 560 846 520S960 392 1060 392S1180 470 1310 330"/>
+  <g class="punto"><circle cx="190" cy="430" r="15"/><circle cx="430" cy="520" r="15"/><circle cx="600" cy="468" r="15"/><circle cx="846" cy="520" r="15"/><circle cx="1060" cy="392" r="15"/></g>
+  <g text-anchor="middle"><text x="190" y="392">Idea</text><text x="430" y="578">Documentos</text><text x="592" y="430">Diseño</text><text x="846" y="578">Construcción</text><text x="1072" y="350">Lanzamiento</text></g>
+  <path class="vuelta" d="M838 462C812 484 786 488 778 528"/>
+  <text class="nota" x="786" y="326" text-anchor="middle">¿Te saliste? Por aquí se vuelve</text>
+  <g transform="translate(856 420)"><circle r="21" fill="#ffd23f" stroke="#10231c" stroke-width="6"/><circle cx="-11" cy="4" r="3.4" fill="#10231c"/><circle cx="-1" cy="6" r="3.4" fill="#10231c"/></g>
+</svg>

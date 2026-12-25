@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentar proyecto"
+  short_description: "Te entrevista y deja escrito qué se construye y por qué"
+  default_prompt: "Usa $documentar-proyecto para entrevistarme sobre mi idea y dejarla escrita antes de construir. Solo documentos, sin código."

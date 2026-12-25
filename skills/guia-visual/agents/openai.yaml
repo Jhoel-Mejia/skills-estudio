@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guía visual"
+  short_description: "De tus referencias a una guía, componentes y propuestas"
+  default_prompt: "Usa $guia-visual para definir cómo se ve mi producto a partir de mis referencias. Enséñame la guía antes de construir."

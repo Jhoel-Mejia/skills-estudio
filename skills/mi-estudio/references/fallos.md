@@ -1,0 +1,24 @@
+## Lo que ya falló y cómo se arregló
+
+- Cinta que cambiaba de sentido de golpe → frena, pasa por cero y acelera.
+- Imagen que seguía al cursor pegada → lo sigue con peso y nace a su lado.
+- Al cruzar entre dos objetos se encendía y apagaba la escena → el estado aguanta mientras se cruza.
+- Metal que parecía plástico → faltaba qué reflejar: dos paneles de luz altos a los lados.
+- Vista previa hundida junto a un panel largo → arriba y fija al bajar.
+- Tarjetas asomando por los lados de la barra fija → el fondo de la barra cubre todo el ancho.
+- Caja con cinco frutas donde solo se veía una: estaban dibujadas, pero detrás de la madera → lo que cuenta va en la fila que asoma. Contar elementos no prueba que se vean; hay que mirar la captura.
+- Una pestaña fija que tapaba los botones de la sección donde más se usan → se guarda mientras esa sección está en pantalla.
+- Pares «esto o esto» con dibujitos abstractos → la misma página del cliente, en dos versiones.
+- Escena bien a 1280 que a 1920 o 2560 quedaba vacía o cortada → el alto crece con el ancho y la escena tiene un tope. Mira también una captura ancha.
+- Efecto que solo vivía con el cursor → el dedo hace lo mismo al arrastrar, y al soltar todo vuelve a su sitio.
+- Una muestra para clientes armaba siempre una landing normal aunque se eligieran cosas distintas → se elige primero un mundo completo (materia, letra, luz y gesto juntos). Lo suelto se afina después, si quieren.
+- Preguntar «¿con tradición o directa?» no sirve cuando cada diseño es muy distinto: la respuesta en abstracto no dice nada. La letra y el color se eligen **viéndolos puestos** en el mundo que ya le gustó, con opciones que no se parezcan (gótica, pixel, de cine, caligrafía), no con dos variantes tibias.
+- Un «Listo» verde dentro de una bandeja de opciones parecía el botón que avanzaba, y el de seguir quedaba pálido en una esquina → un solo color para lo que avanza, siempre visible; lo que retoca se abre y se cierra con su mismo botón. Antes de la primera elección, dos frases: qué se hace y qué no compromete.
+- Una letra de otra familia cambia ancho y alto: cada una lleva su interlineado, y el objeto se corre para no taparla. Mirar siempre la matriz de letras por mundos, no una sola.
+- Tres webs seguidas sin parecerse → una idea que solo sirva a ese rubro: el perro mide la página, la palabra es una cara, el motor suena. Si la idea sirve para otro negocio cambiando el nombre, todavía no está.
+- Texto encima de un protagonista que cruza la página → cada sección declara qué lado deja libre y el dibujo calcula su camino con eso.
+- Espuma con celdas de Voronoi rectas parecía piso agrietado → burbujas redondas en tres tamaños, con luz de esfera y un fondo que tapa los huecos.
+- Metal al rojo sobre fondo rojo no se veía → fondo casi negro: lo que brilla necesita oscuridad.
+- En celular, la lata que viaja tapaba los textos de paso → el texto se desvanece mientras ella cruza.
+- Una foto grande en medio de un formulario empujaba «Guardar» fuera de la pantalla y se mezclaba con la sección siguiente → lo que se edita se abre en su propia ventana: la imagen se ajusta al sitio que queda y las acciones van fijas abajo, siempre las mismas dos. Pruébalo a 360 × 620, que es un teléfono con la barra del navegador.
+- Portada bien a 1280 × 800 y rota a 1366 × 660 o 390 × 760 → el objeto se mide también con el alto. Mira una captura baja.

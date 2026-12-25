@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revisión de seguridad"
+  short_description: "Claves, permisos, datos y problemas legales de un proyecto"
+  default_prompt: "Usa $revision-seguridad para revisar esta carpeta, decirme qué es urgente y marcar conmigo lo que ya hice y lo que falta."
