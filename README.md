@@ -87,7 +87,7 @@ Son archivos de texto tuyos. Sirven aunque cambies de chat, de agente o de compu
 
 ## Antes de confiar
 
-- **Lee lo que instalas**, aquí y en cualquier parte: una skill le da órdenes a tu agente. Estas son texto, más tres herramientas de Node que solo leen tu proyecto: `estado.mjs`, `web.mjs` y `seguridad.mjs`.
+- **Lee lo que instalas**, aquí y en cualquier parte: una skill le da órdenes a tu agente. Estas son texto, más cuatro herramientas de Node que solo leen tu proyecto: `estado.mjs`, `web.mjs`, `seguridad.mjs` y `pistas.mjs`.
 - `revision-web` y `revision-seguridad` piden Node 24. La primera usa Chrome y `puppeteer-core` para comparar la página con y sin JavaScript; sin ellos revisa lo demás.
 - Las revisiones reducen riesgos. No certifican nada ni reemplazan a un abogado o a un especialista.
 - Borrar, pagar, publicar o tocar datos reales: están escritas para pedirte permiso. Aun así, trabaja con git y con copias.

@@ -15,15 +15,19 @@ Usa solo lo que aplica al proyecto.
 - Fotos, letras y código con licencia conocida; nada inventado en reseñas o cifras.
 
 **Si tiene servidor, cuentas o base de datos**
-- Cada ruta comprueba sesión y dueño en el servidor.
+- Cada ruta comprueba sesión y dueño en el servidor, probado con dos cuentas.
+- Cada respuesta lleva solo los campos que usa su pantalla.
+- Los archivos de clientes son privados y se abren con enlaces que caducan.
+- Las respuestas privadas no se guardan en cachés compartidas.
 - Los datos se validan en el servidor; el texto ajeno no se ejecuta.
 - Topes por conexión en formularios, entrada y lo que cuesta dinero.
 - Librerías sin fallos graves que lleguen al código.
 - Los errores no enseñan detalles y las fallas niegan el paso.
-- Se puede borrar a una persona y todo lo suyo.
+- Se puede borrar a una persona y todo lo suyo, también sus archivos.
 
 **Si cobra**
 - Precio y total calculados en el servidor; pago confirmado por aviso firmado y una sola vez.
+- Un pago cancelado, devuelto o fallido quita el acceso, y eso lo comprueba el servidor.
 - Condiciones, devoluciones y renovación visibles junto al botón.
 
 ## Lo hace la persona
@@ -44,3 +48,5 @@ Pregunta en qué está cada una. Entre paréntesis, cómo mirarlo o hacerlo.
 12. **Contrato firmado** antes de recibir accesos o datos reales.
 13. **Un abogado revisó los textos**, si hay menores, salud, dinero ajeno, suscripciones a EE. UU. o ventas a Europa.
 14. **A quién se avisa si pasa algo**: teléfono, quién apaga, quién habla con los clientes.
+15. **Correo protegido contra suplantación** (SPF, DKIM y DMARC), para que nadie escriba a los clientes en nombre del negocio. (El proveedor de correo da los tres registros; se pegan donde se administra el dominio.)
+16. **Direcciones viejas quitadas**: un subdominio que apunta a un servicio que ya no se usa lo puede tomar otra persona. (Dominio → registros DNS.)

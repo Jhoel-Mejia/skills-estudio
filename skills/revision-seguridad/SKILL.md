@@ -27,14 +27,27 @@ Si existe `LANZAMIENTO.md` en el proyecto, léelo y di en dos líneas cómo va. 
 
 Una landing sin formulario termina rápido; un sistema con usuarios y cobros recorre todo. Listo cuando puedas nombrar **lo peor que podría pasar aquí**: eso se revisa primero y a fondo.
 
+Si la app vive en otra herramienta y aquí no hay código que leer, prepara el [prompt para pegar](references/para-pegar.md) con lo que sepas del proyecto.
+
 ## 2. Revisa
 
 ```
 node <skill>/scripts/seguridad.mjs <carpeta> --historial
+node <skill>/scripts/pistas.mjs <carpeta>
 node <skill>/scripts/seguridad.mjs https://…      # solo si es suya
 ```
 
-La herramienta encuentra claves con forma conocida, archivos que no deben estar en git, archivos expuestos y cabeceras. Lo demás se lee:
+`seguridad.mjs` encuentra claves con forma conocida, archivos que no deben estar en git, archivos expuestos y cabeceras. `pistas.mjs` señala las líneas que conviene leer primero, con una pregunta en cada una: abre la línea y contéstala.
+
+Empieza por **los cinco que más se olvidan**, porque una app que funciona los esconde bien:
+
+1. **Datos de otra persona:** ¿cambiando el número del enlace se ve lo ajeno?
+2. **Precio:** ¿lo decide el servidor o le cree al navegador?
+3. **Avisos de pago:** ¿se comprueba la firma antes de dar algo por pagado?
+4. **Archivos privados:** ¿cualquiera con el enlace abre la foto o el documento de un cliente?
+5. **Datos de más:** ¿la respuesta lleva un correo, teléfono o dirección que la pantalla no enseña?
+
+Después, lo demás:
 
 - **Todo lo que tenga servidor, base de datos, cuentas o pagos:** [Revisión técnica](references/tecnica.md), los apartados que apliquen.
 - **Todo lo que esté o vaya a estar publicado:** [Problemas legales](references/legal.md).
@@ -49,7 +62,7 @@ Para un sistema grande o que mueve dinero, ofrece además la skill `security-aud
 
 La respuesta primero: ¿se puede publicar o entregar así, sí o no? Después, ordenado por daño:
 
-| Riesgo | Qué podría pasar | Dónde | Arreglo |
+| Riesgo | Qué podría pasar | Dónde | Arreglo y qué notará quien la usa |
 |---|---|---|---|
 
 - **Urgente:** alguien puede entrar, cobrar, ver datos de otros o usar una clave hoy.
@@ -64,4 +77,6 @@ Pregunta «Lo hace la persona» de [la lista](references/lista.md) en un solo me
 
 Ese archivo es un mapa de puntos débiles: va en un repositorio privado, fuera de lo que se publica, y sin decir cómo aprovecharlos. En una web publicada, comprueba que `/LANZAMIENTO.md` responda 404.
 
-Sigue con lo que falta de a una cosa, lo más grave primero. Arregla cuando lo encargue, repite la prueba que lo encontró y marca. Está cerrada cuando no queda nada urgente ni «antes de publicar» sin resolver; entonces di cuándo repetirla: al añadir usuarios, pagos o un servicio nuevo, y cada seis meses.
+Sigue con lo que falta de a una cosa, lo más grave primero. Arregla cuando lo encargue y comprueba **los dos lados** con cuentas de prueba: el intruso ya no puede y el dueño todavía puede. Un arreglo que deja fuera a los clientes también es un fallo. Busca el mismo descuido en las demás rutas antes de marcar.
+
+Está cerrada cuando no queda nada urgente ni «antes de publicar» sin resolver; entonces di cuándo repetirla: al añadir usuarios, pagos o un servicio nuevo, y cada seis meses.

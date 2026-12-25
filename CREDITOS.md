@@ -25,6 +25,8 @@ Los límites de vueltas, el atajo para pendientes pequeños, la bitácora y las 
 
 La entrevista por rondas con respuesta recomendada y los tres requisitos para escribir un ADR vienen de las [skills de Matt Pocock](https://github.com/mattpocock/skills) (MIT).
 
+En `revision-seguridad`, los cinco olvidos con que empieza la revisión coinciden con los que cuenta **@sebas.soto222** en un video de TikTok. Las pruebas, el prompt para pegar y lo demás son de este repositorio.
+
 ## La portada
 
 La letra es **Hanken Grotesk**, de sus autores, con la [SIL Open Font License 1.1](docs/hanken-OFL.txt).
